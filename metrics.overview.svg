@@ -73,7 +73,7 @@ svg { --color-calendar-graph-day-L1-bg: #0f5f59 !important; --color-calendar-gra
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            17677 Commits
+                            17678 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -223,62 +223,16 @@ svg { --color-calendar-graph-day-L1-bg: #0f5f59 !important; --color-calendar-gra
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="395.7173779621545" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="395.7173779621545" y="0" width="57.8556944996744" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="453.5730724618289" y="0" width="3.0137483194508263" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="456.58682078127976" y="0" width="1.4462545693189424" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="458.03307535059866" y="0" width="0.96355520862692" height="8" fill="#f7523f"/>
-                    <rect mask="url(#languages-bar)" x="458.99663055922565" y="0" width="0.4547362819831879" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.4513668412088" y="0" width="0.30693546838391983" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="459.75830230959275" y="0" width="0.2416976904073051" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="408.9492832739281" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="408.9492832739281" y="0" width="21.52818697026603" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="430.47747024419414" y="0" width="10.331067983995862" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="440.80853822819" y="0" width="6.882989051744699" height="8" fill="#f7523f"/>
+                    <rect mask="url(#languages-bar)" x="447.6915272799347" y="0" width="5.141077625448059" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="452.83260490538277" y="0" width="3.2483295428204775" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="456.0809344482032" y="0" width="2.1925401363240873" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="458.2734745845273" y="0" width="1.726525415472683" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
-                    <section>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                HTML
-                            </div>
-                            <small>
-                                <div>86.03%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                TypeScript
-                            </div>
-                            <small>
-                                <div>0.66%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f7523f" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                Blade
-                            </div>
-                            <small>
-                                <div>0.21%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                JavaScript
-                            </div>
-                            <small>
-                                <div>0.07%</div>
-                            </small>
-                        </div>
-                    </section>
                     <section>
                         <div class="field language details">
                             <div class="field">
@@ -288,7 +242,7 @@ svg { --color-calendar-graph-day-L1-bg: #0f5f59 !important; --color-calendar-gra
                                 Python
                             </div>
                             <small>
-                                <div>12.58%</div>
+                                <div>88.9%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -299,7 +253,53 @@ svg { --color-calendar-graph-day-L1-bg: #0f5f59 !important; --color-calendar-gra
                                 PHP
                             </div>
                             <small>
-                                <div>0.31%</div>
+                                <div>2.25%</div>
+                            </small>
+                        </div>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                HTML
+                            </div>
+                            <small>
+                                <div>1.12%</div>
+                            </small>
+                        </div>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                JavaScript
+                            </div>
+                            <small>
+                                <div>0.48%</div>
+                            </small>
+                        </div>
+                    </section>
+                    <section>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                TypeScript
+                            </div>
+                            <small>
+                                <div>4.68%</div>
+                            </small>
+                        </div>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#f7523f" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                Blade
+                            </div>
+                            <small>
+                                <div>1.5%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -310,7 +310,7 @@ svg { --color-calendar-graph-day-L1-bg: #0f5f59 !important; --color-calendar-gra
                                 PLpgSQL
                             </div>
                             <small>
-                                <div>0.1%</div>
+                                <div>0.71%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -321,7 +321,7 @@ svg { --color-calendar-graph-day-L1-bg: #0f5f59 !important; --color-calendar-gra
                                 PowerShell
                             </div>
                             <small>
-                                <div>0.05%</div>
+                                <div>0.38%</div>
                             </small>
                         </div>
                     </section>
