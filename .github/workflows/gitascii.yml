@@ -1,0 +1,29 @@
+name: Update GitAscii
+
+# Renders the profile card from gitascii.json (branch `gitascii`) into
+# profiles/default/dark.svg and light.svg on that same branch.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '16 14 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/gitascii.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gitascii-publication
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate and Publish GitAscii SVGs
+        # Pinned to a reviewed commit of Igorcbraz/GitAscii (Dec 10, 2026).
+        uses: Igorcbraz/GitAscii/action@b370d23e6389d3b4352ebd4a2ccd2d2be1d1688e
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}

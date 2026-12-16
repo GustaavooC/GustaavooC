@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#1b2836"/>
+      <stop offset="1" stop-color="#0a0f16"/>
+    </radialGradient>
+    <linearGradient id="glow" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#2dd4bf" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="200" cy="200" r="192"/></clipPath>
+    <clipPath id="face"><ellipse cx="200" cy="192" rx="66" ry="78"/></clipPath>
+  </defs>
+  <g clip-path="url(#disc)">
+    <circle cx="200" cy="200" r="192" fill="url(#bg)"/>
+    <!-- hoodie -->
+    <path d="M28 410 C34 336 84 300 150 290 L250 290 C316 300 366 336 372 410 Z" fill="#334155"/>
+    <path d="M120 300 C140 270 260 270 280 300 C262 330 138 330 120 300 Z" fill="#475569"/>
+    <path d="M150 296 C168 284 232 284 250 296 L232 318 C214 308 186 308 168 318 Z" fill="#1e293b"/>
+    <path d="M176 314 L170 362 M224 314 L230 362" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+    <!-- neck -->
+    <path d="M176 238 L176 298 Q200 312 224 298 L224 238 Z" fill="#7a4a2e"/>
+    <!-- head -->
+    <ellipse cx="200" cy="192" rx="66" ry="78" fill="#94593a"/>
+    <rect x="130" y="110" width="140" height="170" fill="url(#glow)" clip-path="url(#face)"/>
+    <!-- curly hair with screen rim light -->
+    <g fill="#17100e">
+      <circle cx="146" cy="142" r="22"/><circle cx="164" cy="120" r="24"/><circle cx="190" cy="108" r="25"/>
+      <circle cx="216" cy="108" r="25"/><circle cx="240" cy="120" r="24"/><circle cx="256" cy="142" r="22"/>
+      <circle cx="176" cy="134" r="20"/><circle cx="204" cy="126" r="22"/><circle cx="230" cy="134" r="20"/>
+    </g>
+    <!-- headphones -->
+    <path d="M127 180 C116 58 284 58 273 180" fill="none" stroke="#0f172a" stroke-width="13" stroke-linecap="round"/>
+    <path d="M133 164 C126 72 274 72 267 164" fill="none" stroke="#2dd4bf" stroke-width="2.5" opacity="0.8"/>
+    <rect x="112" y="168" width="30" height="56" rx="13" fill="#0f172a"/>
+    <rect x="258" y="168" width="30" height="56" rx="13" fill="#0f172a"/>
+    <rect x="117" y="176" width="6" height="40" rx="3" fill="#2dd4bf"/>
+    <rect x="277" y="176" width="6" height="40" rx="3" fill="#2dd4bf"/>
+    <g fill="#17100e">
+      <circle cx="164" cy="116" r="22"/><circle cx="190" cy="104" r="24"/><circle cx="216" cy="104" r="24"/><circle cx="240" cy="116" r="22"/>
+    </g>
+    <g fill="none" stroke="#5eead4" stroke-width="3" stroke-linecap="round" opacity="0.9">
+      <path d="M126 140 a22 22 0 0 1 20 -20"/><path d="M142 112 a24 24 0 0 1 24 -16"/>
+      <path d="M168 94 a25 25 0 0 1 30 -10"/><path d="M206 84 a25 25 0 0 1 30 8"/>
+      <path d="M238 98 a24 24 0 0 1 22 22"/><path d="M262 124 a22 22 0 0 1 16 22"/>
+    </g>
+    <!-- brows -->
+    <path d="M160 168 L186 165" stroke="#17100e" stroke-width="6" stroke-linecap="round"/>
+    <path d="M214 165 L240 168" stroke="#17100e" stroke-width="6" stroke-linecap="round"/>
+    <!-- eyes -->
+    <ellipse cx="174" cy="190" rx="5" ry="6" fill="#17100e"/>
+    <ellipse cx="226" cy="190" rx="5" ry="6" fill="#17100e"/>
+    <!-- glasses -->
+    <g fill="#2dd4bf" fill-opacity="0.16" stroke="#0b1120" stroke-width="5" stroke-linejoin="round">
+      <rect x="152" y="174" width="44" height="32" rx="6"/>
+      <rect x="204" y="174" width="44" height="32" rx="6"/>
+    </g>
+    <path d="M196 186 L204 186" stroke="#0b1120" stroke-width="5"/>
+    <path d="M160 202 L174 180 M212 202 L226 180" stroke="#ccfbf1" stroke-width="2.5" opacity="0.7"/>
+    <!-- nose & confident half-smile -->
+    <path d="M196 210 q5 7 10 0" fill="none" stroke="#5e341f" stroke-width="4" stroke-linecap="round"/>
+    <path d="M180 234 Q202 246 222 230" fill="none" stroke="#3a1a10" stroke-width="5" stroke-linecap="round"/>
+    <!-- laptop (back of lid facing viewer) -->
+    <path d="M86 336 L314 336 L322 410 L78 410 Z" fill="url(#lid)"/>
+    <path d="M86 336 L314 336" stroke="#e2e8f0" stroke-width="3"/>
+    <text x="200" y="384" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="34" fill="#0f766e">&lt;/&gt;</text>
+  </g>
+  <circle cx="200" cy="200" r="192" fill="none" stroke="#2dd4bf" stroke-width="4" opacity="0.6"/>
+</svg>

@@ -1,0 +1,80 @@
+name: Metrics
+
+# Renders two metrics cards with lowlighter/metrics and commits them to the
+# `metrics` branch, so the main branch does not get a commit every day.
+# Requires the repository secret METRICS_TOKEN (a personal access token).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 5 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/metrics.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metrics
+  cancel-in-progress: true
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      HAS_METRICS_TOKEN: ${{ secrets.METRICS_TOKEN != '' }}
+    steps:
+      - name: Missing METRICS_TOKEN
+        if: env.HAS_METRICS_TOKEN != 'true'
+        run: echo "::warning::Add the METRICS_TOKEN secret (Settings > Secrets and variables > Actions) to render the metrics cards."
+
+      - name: Overview card (activity, community, repositories, languages)
+        if: env.HAS_METRICS_TOKEN == 'true'
+        uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: GustaavooC
+          committer_branch: metrics
+          committer_message: 'chore: update metrics.overview.svg [skip ci]'
+          filename: metrics.overview.svg
+          template: classic
+          base: header, activity, community, repositories
+          config_timezone: America/Sao_Paulo
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+          extras_css: |
+            svg { color: #9aa7b2 !important; font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace !important; font-size: 13px !important; }
+            h1, h2, h3 { color: #2dd4bf !important; }
+            .field svg { fill: #2a9d8f !important; }
+            .calendar { filter: hue-rotate(38deg) saturate(1.1); }
+            svg { --color-calendar-graph-day-L1-bg: #0f5f59 !important; --color-calendar-graph-day-L2-bg: #14857a !important; --color-calendar-graph-day-L3-bg: #1fb5a5 !important; --color-calendar-graph-day-L4-bg: #2dd4bf !important; }
+
+      - name: Habits card (coding habits, isometric calendar)
+        if: env.HAS_METRICS_TOKEN == 'true'
+        uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: GustaavooC
+          committer_branch: metrics
+          committer_message: 'chore: update metrics.habits.svg [skip ci]'
+          filename: metrics.habits.svg
+          template: classic
+          base: ''
+          config_timezone: America/Sao_Paulo
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          plugin_habits_charts_type: classic
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          extras_css: |
+            svg[viewBox^="0,0 480"] { filter: hue-rotate(38deg) saturate(1.1); }
+            svg { color: #9aa7b2 !important; font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace !important; font-size: 13px !important; }
+            h1, h2, h3 { color: #2dd4bf !important; }
+            .field svg { fill: #2a9d8f !important; }
+            svg { --color-calendar-graph-day-L1-bg: #0f5f59 !important; --color-calendar-graph-day-L2-bg: #14857a !important; --color-calendar-graph-day-L3-bg: #1fb5a5 !important; --color-calendar-graph-day-L4-bg: #2dd4bf !important; }
