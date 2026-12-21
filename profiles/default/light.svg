@@ -129,14 +129,14 @@
       <text x="452" y="14" font-family="'JetBrains Mono', monospace" font-size="10" fill="#2dd4bf">+</text>
     
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#1f2b38">─</tspan><tspan fill="#2dd4bf"> gustavo@backend:~$ neofetch </tspan><tspan fill="#1f2b38">──────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#f5a623">. Uptime: </tspan><tspan fill="#263241">................</tspan><tspan fill="#c9d6df"> 8 years, 4 months, 5 days</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#f5a623">. Uptime: </tspan><tspan fill="#263241">................</tspan><tspan fill="#c9d6df"> 8 years, 4 months, 6 days</tspan></text>
 <text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#f5a623">. Location: </tspan><tspan fill="#263241">..............................</tspan><tspan fill="#c9d6df"> Recife Pe</tspan></text>
 <text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#f5a623">. Languages: </tspan><tspan fill="#263241">................</tspan><tspan fill="#c9d6df"> PHP, Python, Java, SQL</tspan></text>
 <text x="12" y="92" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#f5a623">. Joined: </tspan><tspan fill="#263241">.................................</tspan><tspan fill="#c9d6df"> Aug 2018</tspan></text>
 <text x="12" y="110" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#f5a623">. Status: </tspan><tspan fill="#263241">..............</tspan><tspan fill="#c9d6df"> shipping APIs &amp; automations</tspan></text>
 <text x="12" y="128" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#f5a623">. Highlights: </tspan><tspan fill="#263241">........</tspan><tspan fill="#c9d6df"> Laravel, Redis, Docker, OWASP</tspan></text>
 <text x="12" y="154" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#1f2b38">─</tspan><tspan fill="#2dd4bf"> Activity </tspan><tspan fill="#1f2b38">─────────────────────────────────────────</tspan></text>
-<text x="12" y="172" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#f5a623">. Repos: </tspan><tspan fill="#263241">............</tspan><tspan fill="#67e8f9"> 13</tspan><tspan fill="#1f2b38"> | </tspan><tspan fill="#f5a623">. Commits: </tspan><tspan fill="#263241">......</tspan><tspan fill="#67e8f9"> 19,314</tspan></text>
+<text x="12" y="172" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#f5a623">. Repos: </tspan><tspan fill="#263241">............</tspan><tspan fill="#67e8f9"> 13</tspan><tspan fill="#1f2b38"> | </tspan><tspan fill="#f5a623">. Commits: </tspan><tspan fill="#263241">......</tspan><tspan fill="#67e8f9"> 19,377</tspan></text>
   
     </g>
   
@@ -552,8 +552,9 @@
 <rect class="c-w_heatmap" style="animation-delay:1.053s" x="753.25" y="91.25" width="11" height="11" rx="2.5" fill="#2dd4bf"><title>2026-12-16: 34 contributions</title></rect>
 <rect class="c-w_heatmap" style="animation-delay:1.098s" x="753.25" y="105" width="11" height="11" rx="2.5" fill="#0f5f59"><title>2026-12-17: 14 contributions</title></rect>
 <rect class="c-w_heatmap" style="animation-delay:1.143s" x="753.25" y="118.75" width="11" height="11" rx="2.5" fill="#99f6e4"><title>2026-12-18: 105 contributions</title></rect>
-<rect class="c-w_heatmap" style="animation-delay:1.188s" x="753.25" y="132.5" width="11" height="11" rx="2.5" fill="#99f6e4"><title>2026-12-19: 92 contributions</title></rect>
-<rect class="c-w_heatmap" style="animation-delay:0.936s" x="767" y="50" width="11" height="11" rx="2.5" fill="#0f5f59"><title>2026-12-20: 10 contributions</title></rect>
+<rect class="c-w_heatmap" style="animation-delay:1.188s" x="753.25" y="132.5" width="11" height="11" rx="2.5" fill="#99f6e4"><title>2026-12-19: 96 contributions</title></rect>
+<rect class="c-w_heatmap" style="animation-delay:0.936s" x="767" y="50" width="11" height="11" rx="2.5" fill="#14857a"><title>2026-12-20: 20 contributions</title></rect>
+<rect class="c-w_heatmap" style="animation-delay:0.981s" x="767" y="63.75" width="11" height="11" rx="2.5" fill="#2dd4bf"><title>2026-12-21: 49 contributions</title></rect>
 <text x="658.25" y="161.1" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
 <rect x="664.25" y="152.25" width="11" height="11" rx="2.2" fill="#111a22"/>
 <rect x="678" y="152.25" width="11" height="11" rx="2.2" fill="#0c3b3a"/>
@@ -563,9 +564,9 @@
 <rect x="733" y="152.25" width="11" height="11" rx="2.2" fill="#99f6e4"/>
 <text x="778" y="161.1" fill="#7d8590" font-size="10" text-anchor="end">More</text>
 <line x1="0" y1="177.25" x2="800" y2="177.25" stroke="#1c2530" stroke-opacity="0.25"/>
-<text x="22" y="201.25" font-size="13" fill="#39d353"><tspan font-weight="700">19,314</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
-<text x="778" y="201.25" font-size="12" fill="#7d8590" text-anchor="end">Dec 21, 2025 &#8594; Dec 20, 2026</text>
-<text x="22" y="225.25" font-size="13" fill="#7d8590">current streak <tspan fill="#2dd4bf" font-weight="700">7 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#2dd4bf" font-weight="700">20 days</tspan></text>
+<text x="22" y="201.25" font-size="13" fill="#39d353"><tspan font-weight="700">19,377</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
+<text x="778" y="201.25" font-size="12" fill="#7d8590" text-anchor="end">Dec 21, 2025 &#8594; Dec 21, 2026</text>
+<text x="22" y="225.25" font-size="13" fill="#7d8590">current streak <tspan fill="#2dd4bf" font-weight="700">8 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#2dd4bf" font-weight="700">20 days</tspan></text>
 <text x="778" y="225.25" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">767</tspan> on Jul 16, 2026</text>
 </svg>
   
